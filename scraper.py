@@ -172,49 +172,66 @@ def download_file(url, target_path):
         return False
 
 
-def main():
+ def main():
     os.makedirs(DOWNLOAD_DIR, exist_ok=True)
     history = load_history()
 
-    # دیکشنری نگهداری ترانه‌ها با کلید نرمال‌شده: { normalized_key: (best_quality_url, raw_filename) }
+    # یک آهنگ برای هر کلید نرمال‌شده؛ نسخه با کیفیت بالاتر نگه داشته می‌شود.
     discovered_songs = {}
 
-    print(f"[*] Starting crawl on {len(TARGET_SITES)} target domains...")
+    print(f"[*] Starting crawl on {len(TARGET_SITES)} target pages...")
 
     for site in TARGET_SITES:
-        links = scrape_site(site)
-        for link in links:
-            key, clean_name = get_normalized_key(link)
+        for link in scrape_site(site):
+            key, _ = get_normalized_key(link)
+
             if not key or key in history:
                 continue
 
             quality = extract_quality_rank(link)
+            current = discovered_songs.get(key)
 
-            # اگر آهنگ قبلاً کشف نشده یا این نسخه کیفیت بالاتری دارد، جایگزین کن
-            if key not in discovered_songs:
+            if current is None or quality > current[0]:
                 discovered_songs[key] = (quality, link)
-            else:
-                existing_quality, _ = discovered_songs[key]
-                if quality > existing_quality:
-                    discovered_songs[key] = (quality, link)
+
+    # ترتیب ثابت باعث می‌شود اجرای مجدد نتایج قابل پیش‌بینی‌تری داشته باشد.
+    selected_songs = sorted(
+        discovered_songs.items(),
+        key=lambda item: item[0]
+    )[:MAX_NEW_SONGS_PER_RUN]
 
     print(
-        f"[*] Found {len(discovered_songs)} unique new songs to download (Duplicates skipped)."
+        f"[*] Found {len(discovered_songs)} unique new songs; "
+        f"selected {len(selected_songs)} (limit: {MAX_NEW_SONGS_PER_RUN})."
     )
 
-    new_downloads = 0
-    for key, (_, best_url) in discovered_songs.items():
-        raw_name = best_url.split("/")[-1].split("?")[0]
+    successful_downloads = 0
+
+    for key, (_, best_url) in selected_songs:
+        raw_name = urllib.parse.unquote(
+            best_url.split("/")[-1].split("?")[0]
+        )
         filename = clean_disk_filename(raw_name)
         target_path = os.path.join(DOWNLOAD_DIR, filename)
 
-        print(f"[+] Downloading [Best Quality]: {filename}")
+        # جلوگیری از بازنویسی فایل موجود با نام یکسان
+        if os.path.exists(target_path):
+            print(f"[=] Already exists, skipping: {filename}")
+            history.add(key)
+            continue
+
+        print(f"[+] Downloading: {filename}")
+
         if download_file(best_url, target_path):
             history.add(key)
-            new_downloads += 1
+            successful_downloads += 1
 
     save_history(history)
-    print(f"[*] Operation complete. Downloaded: {new_downloads} new songs.")
+
+    print(
+        f"[*] Finished. Successfully downloaded "
+        f"{successful_downloads} new songs."
+    )
 
 
 if __name__ == "__main__":
