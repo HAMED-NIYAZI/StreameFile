@@ -32,7 +32,7 @@ TARGET_SITES = [
     "https://dibasmusic.com/",
     "https://behmelody.in/",
     "https://melodya.ir/",
-    "https://sevilmusics.com/topic/ghadimi/
+    "https://sevilmusics.com/topic/ghadimi/",
     "https://melody98.ir/music/",
     "https://niyazmusic.ir/",
     "https://musics-mehr.com/",
