@@ -1,0 +1,43 @@
+name: Cloud Music Sync
+
+on:
+  workflow_dispatch: # امکان اجرا با زدن دکمه Run workflow در گیت‌هاب
+  schedule:
+    - cron: '0 6 * * *' # اجرای خودکار هر روز ساعت ۹:۳۰ صبح به وقت ایران
+
+permissions:
+  contents: write # مجوز کامیت و پوش به مخزن
+
+jobs:
+  run-sync:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout Repository
+        uses: actions/checkout@v4
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Install Dependencies
+        run: |
+          pip install requests beautifulsoup4
+
+      - name: Run Downloader
+        run: |
+          python scraper.py
+
+      - name: Commit and Push Changes
+        run: |
+          git config --global user.name "github-actions[bot]"
+          git config --global user.email "github-actions[bot]@users.noreply.github.com"
+          git add downloads/ downloaded.txt
+          
+          # اگر تغییری وجود داشت کامیت انجام شود
+          if git diff --staged --quiet; then
+            echo "No new files to commit."
+          else
+            git commit -m "chore: auto sync new mp3 files [skip ci]"
+            git push
+          fi
