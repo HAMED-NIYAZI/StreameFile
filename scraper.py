@@ -3,6 +3,7 @@ import re
 import urllib.parse
 from bs4 import BeautifulSoup
 import requests
+MAX_NEW_SONGS_PER_RUN = 100
 
 # لیست سایت‌ها بعد از حذف تکراری‌ها و پالایش لینک‌های نامرتبط
 TARGET_SITES = [
@@ -172,7 +173,7 @@ def download_file(url, target_path):
         return False
 
 
- def main():
+def main():
     os.makedirs(DOWNLOAD_DIR, exist_ok=True)
     history = load_history()
 
