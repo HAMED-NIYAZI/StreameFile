@@ -15,6 +15,7 @@ afrazsangemazarmusicdelir
 afshinazariboghadar
 afshinazarigalingizimdemo
 afshinazarigelinqizim
+afshinazarigelinqzm
 afsosesardsaeidhosseinijasemkhodarahmighasemfazeliafsosesardsaeidhosseinijasemkhodarahmighasemfazeli
 agarhichamagarhicham
 aghasimarobadigari
@@ -47,6 +48,7 @@ ahangemahsharihanozsevilmusic
 ahangenazetanazetagolmoikeshom
 ahangeporshodetooinbadandard
 ahmadazadmoosharaabisevilmusic
+ahmadpakzaddarammiramtehran
 ahmadpakzaddostamnadari
 ahmadpakzadnemishenemishe
 ahmadsaeedibaroon
@@ -59,6 +61,7 @@ ahmadsolodaar
 ahmadsololabkhaand
 ahmadsolonakhoda
 ahmadsolorainbow
+ahngqoflimraft3
 ahuraxnafassabacheheseghashangi
 aiahaydamanchinchini
 aichezoodgozashtjavooni
@@ -75,6 +78,7 @@ aisongchezoodshabmishemusicdelir
 aisongmakheylgedayanmusicdelir
 aisongmannemidanam
 aisongyekfaghatyekhaterastemusicdelir
+aitaghatbiyardelman
 aitekyeyakhdarkaviram
 aitomoohatrangtala
 aitoosinehabsedemo
@@ -119,6 +123,7 @@ amiralipourhasanbarzgarimadar
 amirarsinbeyadmoondani
 amirazimikharabam
 amirbamdadmardetanhayeshab
+amirchitgarchelchelayzakhmi
 amirchitgaryarmastimastikane
 amirdelanshabearezooha
 amirgolestanishakhenabat
@@ -143,6 +148,7 @@ arasarjmandbebincheasheghetshodam
 arasarjmandcomingsoonteaser
 arasarjmandghasrsadaf
 armanhosseinimanghalbamgire
+arminarefifardghobar
 arminnosratiaybanosevilmusic
 arminsabzevarighalaf
 arminzareimishenari
@@ -229,6 +235,7 @@ dayanjavoonboodi
 dayanjavoonboodimusicdelir
 dayantekrar
 deepex5alinajafiideepex5alinajafii
+delbaramirchitgardelbaramirchitgar
 delkashbigharar
 deltodelomrayasamieideltodelomrayasamiei
 deymanpadeshaheghalbammusicdelir
@@ -244,9 +251,12 @@ djambblendmix10
 djatabahamseda25
 djblackcextasy7
 djdimahhaydehshadmehrmix
+djfereweekendlive17
 djjammashupmix14djjammashupmix14
 djmamsidonyaftmohsensharifian
+djmehrzadtardidremix
 djmohrezyehavabarooniremixfarshidhekmatimelody98ir
+djnovintokebaladi
 djnvoneway3
 dolaraomidmehdizadehdolaraomidmehdizadeh
 dorccinemitoonamfaramooshkonamoonhamehdastano
@@ -260,6 +270,7 @@ ehsankhajeamirinagoobargard
 ehsanramezanididirafti
 ehsanramezaniresiderabetetash
 eilyaazimiaddi
+eliajishab
 elissaayshalak
 elovradokhtarekhobeman
 emobandharjakebashi
@@ -293,6 +304,7 @@ farhadtijanebimiram
 farhadtodardelamzendemimani
 farhadtopanahemani
 farhadtoradostdaram
+farhadtorafti
 farhadvahshi
 farshadazadierror
 farshidaminahaybargegoleyassevilmusic
@@ -306,6 +318,7 @@ farzadvagharetefaghi
 fatemehataeinanebaji
 fazelderisghalbam
 fazelkaramijangokedaram
+fedishahdufftehron
 fereydounasraeimanbadtokhoob
 feromixxepisode1
 ferovaalferomixe1
@@ -314,6 +327,7 @@ ferovaalgoleaftabgardoon
 ferovaalhavas
 ferovaalkayameslekhodet
 ferovaalmeslekhodet
+ferovaalparesh
 ferovaalplayback01
 ferovaalsoltaneghalbha
 foadghafaripadeshaheghalbam
@@ -361,6 +375,7 @@ harebunstablelovemusicdelir
 hariraniabozarroohihariraniabozarroohi
 harmophonicbaranbebar
 harmophonicdelkhoon
+harmophonichalekharab
 harmophonichalkharab
 harmophonickhomarecheshmeyar
 harmophonicnazgoleman
@@ -480,6 +495,7 @@ khojastenashemelody98ir
 khojastepiramkardi
 khosroyalda
 khosroyaldamusicdelir
+kianaftkaygyaldayaldashabeasheghooneh
 kianpourtorabharfbezan
 kianpourtorabharfbezanmelody98ir
 kiotkhodetkhubiremixmusicdelir
@@ -535,6 +551,7 @@ majidrazavihaminalan1
 majidrazavihaminalan2
 majidrazaviparmizane
 majidrazavitaghirambede
+manaibordamjangrayabakhtam
 manaichezodgosashtrozegar
 manaishabecheleshabedidar
 manbitomimirammaman
@@ -542,6 +559,7 @@ mashalaranandemashalaranande
 masiharashapdarya
 masiharashapparvaz
 maslakxho3einxvinakadrenalin
+masoudjalalvandyalda
 masoudjalalvandyaldatmobarakehmardekhoone
 masoudjalilianalkolii
 masoudsadeghloobargebarande
@@ -583,6 +601,8 @@ miladjamkogtar
 miladrastaadmim
 miladshahbanditotalaei
 minelashoofak
+minelkiyehkiyehdarmizaneh
+minelnegahkon
 mineltoneghahkon
 mirahmadfereshteh
 mirahmadmastokhomaretam
@@ -601,8 +621,11 @@ moeinremixthe9song
 moeinshadmehrkash
 moeinzandidelamtange
 moeinzdelamtange
+moeinzdelamtangemoeinzandi
+moeinzibayeman
 moeinzmaalemaanbaash
 moeinztogholdadiya
+moeinztoinhojome
 moeinztonesedaat
 mohamadalizadehtoberibaroon
 mohamadkajoriaghebatazeshghto
@@ -628,7 +651,9 @@ mohsenebrahimzadehmanmordammage
 mohsenebrahimzadehnistam
 mohsenebrahimzadehyekiyedoone
 mohsenlorestaniftmaniaheyfeintanejavonet
+mohsenyeganehmahkoom
 mohsenzamanimachebashimmusicdelir
+moinzdelamtange
 mojeztadonyadonyast
 molanaghazalsara
 molkemardomalibaharimolkemardomalibahari
@@ -659,7 +684,9 @@ musicsalamdashchakeram
 musiczendegizeshtezesht
 muziktorbebandamshalo
 nabmanamnabmanam
+narenjakramintajangi
 naserzeynalimanodari
+nastaranshahzadehroyayeman
 nemibinibekanamnemibinibekanam
 night17ehsanramsynight17ehsanramsy
 nimaabbasibemogheresidi
@@ -670,12 +697,14 @@ novanmosaken
 novanshaabeeydi
 novanyadetee
 omidamerimalemanbash
+omidehsantamomkon
 omidoghabiasalemane
 omidoghabichemichasbedemo
 omidoghabichemichasbein
 omidoghabichemichasbeinhava
 omidoghabidelbar
 omidoghabidelbaram
+omidoghabieshgheavval
 omidoghabikaalafe
 omidoghabiparchametbalaa
 omidoghabisalamaleykom
@@ -714,6 +743,9 @@ rahvanxhimandirbedir
 raibodkenareto
 rakoobyekiboodmusicdelir
 raminmehrirefigh
+ramintajanginaranjak
+ramintajanginarenjak
+ramintajanginarenjakmusicdelir
 ramintajangitirhavaie
 ramtinnameyeakharmusicdelir
 raviboghzetarakdarmusicdelir
@@ -731,6 +763,7 @@ rezabahramyar
 rezajamaraniabadrezajamaraniabad
 rezashirighalbam
 rezayariranam
+rohalakaramitarikishabam
 roozbehbemanitaarik
 roozbehnematollahijoonedelam
 rudebenypouriyaadroittoxic
@@ -743,6 +776,7 @@ saeidhossininoghtezaafdemo
 sajadfarhadizirooroo
 samanjalilimamnoonaam
 samanjalilimanmahanmusicnet
+samiabrahamberkeh
 samibeigihalabegooki
 samibeigipeydakardam
 samilonebaladnabodam
@@ -798,15 +832,25 @@ sohrababootorabibavarnemikonam
 sohrababootrabibavarnemikonam
 sohrabpakzaddokhtarironi
 sohrabpakzadyaaghiii
+soufiyalda
 svertocturkishiseasyright
+tashbazihosseinanvaritashbazihosseinanvari
 thedonkieshghoyademandad
 torahsepartorahsepar
 tourajshabankhanihanozamcheshmaytosevilmusic
+tovahidarameshiantovahidarameshian
 unknownartistshanbeyekshanbe
 unknownartistzendegibato
 unknownzangghamginmobileinstagrami1
 vahidmehraadbaloon
 valayarbaghalamkon
 yaseryousefidoramzadimusicdelir
+yasinjalaeibayadberi
 yousefaghayarzadehhamghadam
 yousefzamaniasheghaybiesm
+yousefzamaniasheghayebiesm
+yousefzamaniinnafas
+yousefzamanitahalanadashtim
+zancobordbordmahanmusicnet
+zanconarafigh
+۲yardaarvaghe
